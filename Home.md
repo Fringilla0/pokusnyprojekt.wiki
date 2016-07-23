@@ -1,1 +1,2 @@
-Welcome to the pokusnyprojekt wiki!
+Welcome to the pokusnyprojekt wiki  
+[Speedtest](Speed)
